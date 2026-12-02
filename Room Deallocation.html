@@ -1,0 +1,65 @@
+
+<html>
+    <head>
+       <link rel="stylesheet" href="4.css">
+        <script src="5.js"></script>
+        <title>Dashboard</title>
+    </head>
+    <body class="body2"><ol>
+         <header>
+                <nav class="nav">
+                    <div >
+               
+                    </div>
+                    <ul class="menu">
+                <li><a href="Homepage.html"><h3>Home</h3></a></li>
+                <li><a href="Dashboard Management.html" target="_blank"><h3>Dashboard</h3></a></li>
+                 <li><a href="Room Management.html" target="_blank"><h3>Contact Us</h3></a></li>
+               
+                 </ul>
+                </nav>
+        </header>
+        <main>
+            <h2><a href="Dashboard Management.html" style="color: black;text-decoration: none;"><h3>&#9664;</h3></a></h2>
+
+        <h1 style="text-align:center;">Room Deallocation Management</h1>
+
+        <p style="text-align:center;">
+            View currently allocated students and remove their room allocations.
+        </p>
+
+        <div style="width:90%;margin:auto;overflow-x:auto;">
+
+            <table border="1"
+                   cellpadding="10"
+                   cellspacing="0"
+                   style="width:100%;border-collapse:collapse;text-align:center;background:white;">
+
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Roll Number</th>
+                        <th>Batch</th>
+                        <th>Hall</th>
+                        <th>Floor</th>
+                        <th>Room</th>
+                        <th>Bed</th>
+                        <th>Management Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="deallocationContainer">
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+    <script>
+        displayRoomDeallocation();
+    </script>
+
+</body>
+</html>
